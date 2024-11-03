@@ -9,7 +9,7 @@ We hope to:
 
 ** Wiki Contents: **
 - [ADR Summary](wiki/ADR-Summary)
-- [Questions for EnergyCo]
+- [Questions for EnergyCo](wiki/Questions-for-EnergyCo)
 - [HDD Goals]
 - [VS Guide]
 
