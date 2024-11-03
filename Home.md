@@ -1,4 +1,4 @@
-** Welcome to the Team1-F24-BUSI732 wiki! **
+**Welcome to the Team1-F24-BUSI732 wiki!**
 
 This project is a collaboration of our Data Science Team and EnergyCo to manage a wind turbine in Texas. Our primary objective is to optimize energy production with efficiency and cost-effectiveness. 
 
@@ -7,9 +7,9 @@ We hope to:
 * Develop predictive models that can help us anticipate maintenance needs.
 * Optimize the timing and type of maintenance to minimize costs and maximize efficiency. 
 
-** Wiki Contents: **
+**Wiki Contents:**
 - [ADR Summary](wiki/ADR-Summary)
 - [Questions for EnergyCo](wiki/Questions-for-EnergyCo)
-- [HDD Goals]
-- [VS Guide]
+- [HDD Goals](wiki/HDD-Goals)
+- [Visual Studio Guide](wiki/Visual-Studio-Guide)
 
