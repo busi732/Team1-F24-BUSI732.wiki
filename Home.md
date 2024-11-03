@@ -8,7 +8,7 @@ We hope to:
 * Optimize the timing and type of maintenance to minimize costs and maximize efficiency. 
 
 ** Wiki Contents: **
-- [ADR Summary]
+- [ADR Summary](wiki/ADR-Summary)
 - [Questions for EnergyCo]
 - [HDD Goals]
 - [VS Guide]
