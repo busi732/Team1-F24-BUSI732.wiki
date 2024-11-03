@@ -12,4 +12,6 @@ We hope to:
 - [Questions for EnergyCo](wiki/Questions-for-EnergyCo)
 - [HDD Goals](wiki/HDD-Goals)
 - [Visual Studio Guide](wiki/Visual-Studio-Guide)
+- [Project Research](wiki/Project-Research)
+- [Project Assumptions](wiki/Project-Assumptions)
 
