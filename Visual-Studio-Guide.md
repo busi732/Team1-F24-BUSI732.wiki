@@ -7,6 +7,7 @@
 * Clone the repository with this command
 
 "git clone https://github.com/busi732/Team1-F24-BUSI732.git"
+
 "cd Team1-F24-BUSI732"
 
 3. Set Up 732_turbine_env Environment
