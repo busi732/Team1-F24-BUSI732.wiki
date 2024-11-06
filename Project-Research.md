@@ -19,7 +19,7 @@ _DataPrep_
 
 _SweetViz_
 * renders analysis in as HTML
-*_SweetViz_ visualizes target values and compares datasets
+* _SweetViz_ visualizes target values and compares datasets
 
 _AutoViz_
 * automatic data cleaning recommendations
