@@ -1,16 +1,17 @@
-Goal
+# EDA tool ADR
+**Goal**
 [Selecting an EDA tool for our data]
 
-Date
+**Date**
 [11/06/24]
 
-Status
+**Status**
 [Proposed]
 
-Context
+**Context**
 [EDA is a crucial step in a data science project for the team to digest and understand the data. I conducted research on multiple eda tools to find the one that best fit our data.]
 
-Decision
+**Decision**
 [The decision is to use ydata-profiling for eda on our datasets. 
 
 The alternatives considered for this tool selection were 
@@ -21,7 +22,7 @@ The alternatives considered for this tool selection were
 5. _D-Tale_ - requires manual intervention for deeper insights]
 
 
-Consequences
+**Consequences**
 [Benefits: 
 * Automatic data quality alerts
 * Data privacy
@@ -32,7 +33,7 @@ Tradeoffs:
 * Less efficient for large datasets compared to PySpark or Dask
 * Non-interactive visualizations]
 
-Implementation
+**Implementation**
 [ydata-profiling will be implemented through Python code
 1. Install the package
 
@@ -42,12 +43,11 @@ pip install ydata-profiling
 
 from ydata_profiling import ProfileReport
 
-# Example usage
 profile = ProfileReport(df, title="EDA Report")
 profile.to_notebook_iframe()
 ]
 
-References
+**References**
 [https://towardsdatascience.com/awesome-data-science-tools-to-master-in-2023-data-profiling-edition-29d29310f779, https://towardsdatascience.com/comparing-five-most-popular-eda-tools-dccdef05aa4c]
 
 Revision History
