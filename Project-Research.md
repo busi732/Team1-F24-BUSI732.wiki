@@ -32,3 +32,6 @@ _Lux_
 _D-Tale_
 * interactive GUI makes data formatting easier than other libraries
 *_D-Tale_ is favored for beginners due to its similarity to Excel
+
+**Feature Engineering Research**
+...
