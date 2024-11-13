@@ -15,4 +15,5 @@ We hope to:
 - [Visual Studio Guide](wiki/Visual-Studio-Guide)
 - [Project Research](wiki/Project-Research)
 - [Project Assumptions](wiki/Project-Assumptions)
+- [Model Research](wiki/Project-Research)
 
