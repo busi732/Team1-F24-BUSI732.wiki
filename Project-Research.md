@@ -1,4 +1,4 @@
-**EDA Research**
+# EDA Research
 * data profiling - summarizing a dataset through descriptive statistics, associated with automated reporting
 
 _ydata-Profiling_
@@ -33,7 +33,7 @@ _D-Tale_
 * interactive GUI makes data formatting easier than other libraries
 *_D-Tale_ is favored for beginners due to its similarity to Excel
 
-**Feature Engineering Research**
+# Feature Engineering Research
 * feature engineering - transforming raw data into relevant information for machine learning models, selecting the most pertinent aspects of raw training data
 * feature - a variable that is important for predicting a specified target
 
@@ -43,7 +43,7 @@ _Feature Engineering Techniques_
 * feature selection - selecting a subset of the most relevant features to represent a model (dimensionality reduction)
 * feature scaling - rescales features and limits the impace of large scales on models; min-max scaling, z-score scaling
 
-**Sources**
+# Sources
 https://towardsdatascience.com/comparing-five-most-popular-eda-tools-dccdef05aa4c
 https://www.ibm.com/topics/feature-engineering
 https://towardsdatascience.com/what-is-feature-engineering-bfd25b2b26b2
