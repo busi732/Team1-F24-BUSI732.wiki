@@ -34,4 +34,16 @@ _D-Tale_
 *_D-Tale_ is favored for beginners due to its similarity to Excel
 
 **Feature Engineering Research**
-...
+* feature engineering - transforming raw data into relevant information for machine learning models, selecting the most pertinent aspects of raw training data
+* feature - a variable that is important for predicting a specified target
+
+_Feature Engineering Techniques_
+* feature transformation - converting one feature type into another; binning, one-hot encoding
+* feature extraction - creating a new dimensional space for a model by combining variables into new variables to reduce the dimensions of a model's feature space (dimensionality reduction); pca, lda
+* feature selection - selecting a subset of the most relevant features to represent a model (dimensionality reduction)
+* feature scaling - rescales features and limits the impace of large scales on models; min-max scaling, z-score scaling
+
+**Sources**
+https://towardsdatascience.com/comparing-five-most-popular-eda-tools-dccdef05aa4c
+https://www.ibm.com/topics/feature-engineering
+https://towardsdatascience.com/what-is-feature-engineering-bfd25b2b26b2
