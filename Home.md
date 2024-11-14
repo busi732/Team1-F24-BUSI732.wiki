@@ -17,5 +17,4 @@ We hope to:
 - [Project Research](wiki/Project-Research)
 - [Python Model Research](wiki/Python-Model-Research)
 - [Project Assumptions](wiki/Project-Assumptions)
-- [Model Research](wiki/Project-Research)
 
