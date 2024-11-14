@@ -12,6 +12,7 @@ We hope to:
 - [ADRs](wiki/ADRs)
 - [Questions for EnergyCo](wiki/Questions-for-EnergyCo)
 - [HDD Goals](wiki/HDD-Goals)
+- [Model Considerations](wiki/Model-Considerations)
 - [Visual Studio Guide](wiki/Visual-Studio-Guide)
 - [Project Research](wiki/Project-Research)
 - [Python Model Research](wiki/Python-Model-Research)
