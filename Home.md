@@ -14,6 +14,7 @@ We hope to:
 - [HDD Goals](wiki/HDD-Goals)
 - [Visual Studio Guide](wiki/Visual-Studio-Guide)
 - [Project Research](wiki/Project-Research)
+- [Python Model Research](wiki/Python-Model-Research)
 - [Project Assumptions](wiki/Project-Assumptions)
 - [Model Research](wiki/Project-Research)
 
