@@ -7,7 +7,8 @@ Objective Function
 Where:
 
 𝐶Maintenance(i): Includes in house maintenance (50,000 per fault type annually) or external maintenance costs (0,000/trip normal season, 50,000/trip high-demand season).
-
+   Variables: 
+Maintenance costs per fault type (status_data: FaultMsg, Main Status, Fault)
      * Variables: 
            * Maintenance costs per fault type (status_data: FaultMsg, Main Status, Fault)
            * Energy production loss during downtime (scada_data: WEC: Production kWh, WEC: Operating Hours)
