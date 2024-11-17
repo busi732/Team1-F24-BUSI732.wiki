@@ -2,9 +2,7 @@ Objective Function
 * Optimize the timing and type of maintenance to minimize costs while ensuring operational reliability.
           
         Minimize Total Maintenance Cost (TMC): 
-
-            
-                    ![image](https://github.com/user-attachments/assets/9bf8a1aa-6e83-477c-bdd8-cff120d0e536)
+![image](https://github.com/user-attachments/assets/3bb396b0-5831-4291-bf3f-9a340c7f5fb6)
 
 
 
