@@ -3,7 +3,7 @@ Objective Function
           
         Minimize Total Maintenance Cost (TMC): 
 
-                  ![image](https://github.com/user-attachments/assets/e1ddf84c-4e74-4fdb-b2a4-fd2404bdaf41)
+                 ![image](https://github.com/user-attachments/assets/e1ddf84c-4e74-4fdb-b2a4-fd2404bdaf41)
 
 
 
