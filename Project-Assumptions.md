@@ -5,11 +5,15 @@ Objective Function
 ![image](https://github.com/user-attachments/assets/3bb396b0-5831-4291-bf3f-9a340c7f5fb6)
 
 Where:
+
 _CMaintenance(i):_includes in house ($750,000 per fault type annually) or external maintenance cost ($50,000/trip normal season, $150,000/trip high high demand season. 
+
     Relevant Variables: 
         * Maintenance costs per fault type (status_data: FaultMsg, Main Status, Fault)
         * Energy production loss during downtime (scada_data: WEC: Production kwh, WEC: Operating Hours).
+
 _CDowntime(i): _the opportunity costs due to turbine downtime during fault repairs or preventive actions. 
+
     Relevant Variables: 
         * Fault occurrence frequency (fault_data: Fault)
         * SCADA production metrics: WEC: Production kwh.
