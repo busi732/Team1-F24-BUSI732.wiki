@@ -4,15 +4,18 @@ Objective Function
         Minimize Total Maintenance Cost (TMC): 
 ![image](https://github.com/user-attachments/assets/3bb396b0-5831-4291-bf3f-9a340c7f5fb6)
 
-Where:=
-* 𝐶Maintenance(i): Includes in house maintenance (50,000 per fault type annually) or external maintenance costs (0,000/trip normal season, 50,000/trip high-demand season). __****
+Where:
+
+* 𝐶Maintenance(i): Includes in house maintenance (50,000 per fault type annually) or external maintenance costs (0,000/trip normal season, 50,000/trip high-demand season). 
      * Variables: 
-           * Maintenance costs per fault type (status_data: FaultMsg, Main Status, Fault)****
-           * Energy production loss during downtime (scada_data: WEC: Production kWh, WEC: Operating Hours).****
-*𝐶Downtime(i): the opportunity cost due to turbine downtime during fault repairs or preventive actions.****
+           * Maintenance costs per fault type (status_data: FaultMsg, Main Status, Fault)
+           * Energy production loss during downtime (scada_data: WEC: Production kWh, WEC: Operating Hours)
+
+*𝐶Downtime(i): the opportunity cost due to turbine downtime during fault repairs or preventive actions.
      *Variables: 
-           * Fault occurrence frequency (fault_data: Fault)****
-           * SCADA production metrics: WEC: Production kWh.****
+           * Fault occurrence frequency (fault_data: Fault).
+           * SCADA production metrics: WEC: Production kWh.
+
 
 
 Decision Variables
