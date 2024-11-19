@@ -1,4 +1,4 @@
-# Architecture Decision Record (ADR) Template
+# Architecture Decision Record (ADR)
 
 **Goal**: Use Conda for Environment Management and Dependency Resolution
 
