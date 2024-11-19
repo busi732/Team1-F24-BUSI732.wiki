@@ -19,11 +19,11 @@ Given the diverse needs of data analysis, optimization, and machine learning wor
 
 ### Decision
 The team will use **Conda** for:
-1. Creating and managing isolated Python environments for development.
-2. Resolving dependencies efficiently.
-3. Sharing environment configurations using an `environment.yml` file for reproducibility.
-4. Gurobi is required for optimization tasks and can be seamlessly integrated into the Conda environment.
-5. Conda integrates well with Jupyter notebooks.
+- Creating and managing isolated Python environments for development.
+- Resolving dependencies efficiently.
+- Sharing environment configurations using an `environment.yml` file for reproducibility.
+- Gurobi is required for optimization tasks and can be seamlessly integrated into the Conda environment.
+- Conda integrates well with Jupyter notebooks.
 
 ***
 
@@ -43,6 +43,7 @@ The team will use **Conda** for:
 - The project environment is defined in the `environment.yml` file, which includes all required dependencies. 
 
 **Necessary Packages**
+
 The `environment.yml` file includes all required packages. Key packages for this project include:
 - Python Core Libraries: `python`, `ipykernel`
 - Data Analysis: `numpy`, `pandas`
