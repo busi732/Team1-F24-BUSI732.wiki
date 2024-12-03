@@ -43,7 +43,15 @@ _Feature Engineering Techniques_
 * feature selection - selecting a subset of the most relevant features to represent a model (dimensionality reduction)
 * feature scaling - rescales features and limits the impace of large scales on models; min-max scaling, z-score scaling
 
+# Fault Type Research
+* GF - Generator Heating Fault
+* MF - Mains Failure Fault
+* FF - Feeding Fault
+* AF - Air Cooling Fault
+* EF - Excitation Fault
+
 # Sources
 https://towardsdatascience.com/comparing-five-most-popular-eda-tools-dccdef05aa4c
 https://www.ibm.com/topics/feature-engineering
 https://towardsdatascience.com/what-is-feature-engineering-bfd25b2b26b2
+https://www.sciencedirect.com/science/article/pii/S2667305324000486
