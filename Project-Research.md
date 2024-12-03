@@ -51,6 +51,7 @@ _Feature Engineering Techniques_
 * EF - Excitation Fault
 
 # kWh price of wind power in Texas
+* "According to the US EIA, the average wholesale price of wind power in Texas is $26 per megawatt-hour (equivalent to 2.6 cents/kWh)." (Pressler, quickelectricity.com)
 
 # Sources
 https://towardsdatascience.com/comparing-five-most-popular-eda-tools-dccdef05aa4c
