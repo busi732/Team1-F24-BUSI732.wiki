@@ -50,8 +50,11 @@ _Feature Engineering Techniques_
 * AF - Air Cooling Fault
 * EF - Excitation Fault
 
+# kWh price of wind power in Texas
+
 # Sources
 https://towardsdatascience.com/comparing-five-most-popular-eda-tools-dccdef05aa4c
 https://www.ibm.com/topics/feature-engineering
 https://towardsdatascience.com/what-is-feature-engineering-bfd25b2b26b2
 https://www.sciencedirect.com/science/article/pii/S2667305324000486
+https://quickelectricity.com/wind-turbines-in-texas/#:~:text=The%20following%20example%20is%20very,to%202.6%20cents%2FkWh).
