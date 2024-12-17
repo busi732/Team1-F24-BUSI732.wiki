@@ -1,6 +1,6 @@
 # ADR: Using draw.io for Output ERDs
 
-**Goal**: [Entity-Relationship Diagrams (ERDs) are essential for visualizing database structures and relationships during system design and development. We need a tool that meets the following criteria]
+**Goal**: [Entity-Relationship Diagrams (ERDs) are essential for visualizing database structures and relationships during system design and development. We need to make a decision for choosing a tool to crease ERD]
 
 **Date**:[11/17/2024]
 
