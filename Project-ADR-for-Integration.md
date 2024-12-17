@@ -70,8 +70,6 @@ Negative:
 
 1. How to Use Conda With Github Actions: https://autobencoder.com/2020-08-24-conda-actions/
 
-2. User Guide: https://www.diagrams.net/doc/
-
 
 ***
 ### Revision History
