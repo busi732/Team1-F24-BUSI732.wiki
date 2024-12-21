@@ -21,6 +21,8 @@ We hope to:
 - [Project Assumptions](wiki/Project-Assumptions)
 - [ADR for Output ERD tool](wiki/Project-ADR-for-ERD-tool)
 - [ADR for Integration](wiki/Project-ADR-for-Integration)
+- [ADR for Maintenance Optimization Strategy](ADR-for-Maintenance-Optimization-Strategy)
+
 
 
 
