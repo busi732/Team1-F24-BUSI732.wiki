@@ -28,12 +28,18 @@ The project aims to optimize maintenance timing and type to minimize costs while
 - **External Maintenance**: Reserved for high-severity faults where efficiency and expertise are critical despite higher expenses.
 
 #### Integration of Fault Severity into Optimization Model
-- **Metrics**: Fault Severity Classification, FaultMsg, Main Status, and Maintenance Costs will drive decisions.
-- Fault severity will be incorporated as part of the **Total Maintenance Cost (TMC)** optimization equation.
+- **Metrics**: Fault types (e.g., Routine, Critical) and high-demand status will drive maintenance cost decisions.
+- **Cost Definition**: Fault severity will determine:
+  - Routine faults → $750,000 annually for in-house maintenance.
+  - Critical faults → $50,000/trip for external maintenance in normal seasons and $150,000/trip in high-demand seasons.
 
-#### Thresholds and Triggers
-- Establish thresholds for fault severity levels to automate maintenance type selection.
-- Align thresholds with SCADA metrics to proactively identify high-severity faults.
+#### Downtime and Maintenance Costs:
+- **Total Maintenance Cost (TMC)** will incorporate:
+  - Maintenance costs per fault type.
+  - Downtime costs, calculated based on production loss per kWh during fault downtime.
+
+#### Constraints:
+- Downtime per observation will be capped at 24 hours.
 
 ---
 
@@ -52,30 +58,31 @@ The project aims to optimize maintenance timing and type to minimize costs while
 
 ### Implementation
 
-#### Data Preparation
-Classify fault severity using SCADA data metrics, including:
-- **Fault**: Type and frequency of occurrence.
-- **FaultMsg**: Descriptive fault messages.
-- **Main Status/Sub Status**: Operational condition during fault.
+#### Data Preparation:
+- **Classification**: Classify fault severity using data metrics:
+  - Fault: Type and frequency of occurrence.
+  - Is_High_Demand: Indicator of high-demand periods.
+  - WEC: Production kWh for downtime calculations.
 
-#### Model Integration
-- Embed fault severity classifications into the **TMC optimization model**.
-- Define cost parameters for in-house and external maintenance within the model:
-  - **Low-Severity Faults**: $750,000 annually for in-house maintenance.
-  - **High-Severity Faults**: $50,000/trip for external maintenance in normal seasons and $150,000/trip in high-demand seasons.
+#### Model Integration:
+- Develop the optimization model using the PuLP package.
+- Define the objective function to minimize Total Maintenance Cost (TMC), which includes:
+  - Maintenance costs based on fault type and demand.
+  - Downtime costs calculated using WEC: Production kWh data.
 
-#### Decision Logic
-- Incorporate fault severity-based thresholds to automate maintenance type selection:
-  - **Routine Faults → In-House Maintenance**.
-  - **Critical Faults → External Maintenance**.
+#### Decision Logic:
+- Automate maintenance type selection based on:
+  - Routine faults → In-House Maintenance.
+  - Critical faults → External Maintenance.
+- Add constraints to cap downtime per observation (e.g., 24 hours).
 
-#### Testing and Refinement
-- Simulate the optimization model with historical fault data to validate accuracy.
-- Adjust severity thresholds and cost parameters based on test outcomes.
+#### Testing and Refinement:
+- Simulate the optimization model using historical fault data.
+- Validate output and refine fault thresholds or cost parameters based on test results.
 
 ---
 
 ### References
 - **Project Assumptions**: Total Maintenance Cost (TMC) Optimization Equation.
 - **SCADA Fault Data Analysis**: Data insights to classify faults and establish thresholds.
-- **Predictive Triggers**: SCADA metrics integration for proactive fault detection.
+- **Optimization Code**: Implementation using PuLP for solving the TMC equation.
