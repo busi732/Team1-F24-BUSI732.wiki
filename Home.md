@@ -12,6 +12,7 @@ We hope to:
 - [ADRs](wiki/ADRs)
 - [Questions for EnergyCo](wiki/Questions-for-EnergyCo)
 - [ADR on Conda](wiki/ADR-on-Conda)
+- [ADR on PuLP](wiki/ADR-on-PuLP)
 - [HDD Goals](wiki/HDD-Goals)
 - [Model Considerations](wiki/Model-Considerations)
 - [Visual Studio Guide](wiki/Visual-Studio-Guide)
