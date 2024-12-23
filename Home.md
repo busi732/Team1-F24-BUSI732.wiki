@@ -20,7 +20,7 @@ We hope to:
 - [ADR for Integration](wiki/Project-ADR-for-Integration)
 - [ADR for Maintenance Optimization Strategy](ADR-for-Maintenance-Optimization-Strategy)
 - [ADR for Utilizing .gitignore for Project Collaboration](ADR-for-Utilizing-.gitignore-for-Project-Collaboration)
-- [ADR for High/Low Demand Season](wiki/ADR-for-High/Low-Demand-Season)
+- [ADR for High/Low Demand Seasons](wiki/ADR-for-High/Low-Demand-Seasons)
 - [ADR for EDA](wiki/ADR-for-EDA)
 - [ADR on Conda](wiki/ADR-on-Conda)
 - [ADR on PuLP](wiki/ADR-on-PuLP)
