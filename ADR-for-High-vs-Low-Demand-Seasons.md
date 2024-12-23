@@ -32,6 +32,8 @@ Energy production varies seasonally, with high and low demand periods critical f
 * Sort production data to identify top and bottom production months.
 * Visualize monthly production to identify consecutive months of high and low production to determine 6 month season.
 * Use results for seasonal tagging for optimal maintenance strategy. 
+![image](https://github.com/user-attachments/assets/e4b2051e-4927-4cae-8c99-3503f8b39123)
+
 
 ***
 ### References
