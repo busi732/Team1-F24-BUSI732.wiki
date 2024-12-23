@@ -25,6 +25,39 @@ The team will use **Conda** for:
 - Gurobi is required for optimization tasks and can be seamlessly integrated into the Conda environment.
 - Conda integrates well with Jupyter notebooks.
 
+**Comparison with Alternatives:**
+
+pip-tools：
+- A tool to manage Python dependencies by generating requirements.txt from setup.py or requirements.in file.
+- Strengths: Lightweight and simple to use. Works well with pip and the existing Python ecosystem.
+- Limitation: Does not handle non-Python dependencies (e.g., gurobi).
+
+pyenv:
+- A Python version management tool that allows switching between Python versions.
+- Strengths: Excellent for managing multiple Python versions on the same system. Works well with pip and venv.
+- Limitation: It has Platform Restriction(Mac/Windows) and does not provide dependency or environment management capabilities.
+
+poetry:
+- A Python dependency and packaging tool that manages dependencies via pyproject.toml.
+- Strengths: Modern tool with a streamlined workflow for dependency management and packaging. It also supports virtual environments.
+- Limitation: Need more time to familiarize with pyproject.toml and the poetry ecosystem. And its lack of support for non-Python dependencies 
+
+***
+
+### Reason for why use Conda
+
+**Dependency Management**
+- Automatically resolves complex dependency trees, including non-Python dependencies.
+- Works across multiple platforms, making it suitable for a cross-platform team.
+- It includes a large repository (conda-forge) with precompiled binaries, reducing the need to build packages from the source.
+- Use it when dealing with complex projects that involve scientific computing, machine learning, or optimization tasks requiring non-Python dependencies.
+
+**Environment Management**
+- Provides fully isolated environments to prevent dependency conflicts between projects.
+- Supports exporting and sharing environments through environment.yml.
+- Works seamlessly with Jupyter Notebooks.
+- Use it when reproducibility and consistency across systems are critical.
+
 ***
 
 ### Consequences
@@ -61,6 +94,7 @@ The `environment.yml` file includes all required packages. Key packages for this
 ***
 ### Revision History
 2024-11-18: Initial ADR created and accepted.
+2024-12-10: Revised to address why Conda was chosen and alternatives considered.
 
 ***
 ---
