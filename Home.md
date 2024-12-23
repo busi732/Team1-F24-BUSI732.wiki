@@ -24,6 +24,7 @@ We hope to:
 - [ADR for EDA](wiki/ADR-for-EDA)
 - [ADR on Conda](wiki/ADR-on-Conda)
 - [ADR on PuLP](wiki/ADR-on-PuLP)
+- [ADR for Using Matplotlib for Data Visualization](ADR-for-Using-Matplotlib-for-Data-Visualization)
 
 
 
