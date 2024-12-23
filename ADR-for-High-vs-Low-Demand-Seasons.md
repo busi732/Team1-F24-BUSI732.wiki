@@ -7,7 +7,7 @@
 ***
 
 ### Context
-Energy production varies seasonally, with high and low demand periods critical for capacity planning. Identifying these periods allows for better maintenance forecasting at the lowest cost. 
+Energy production varies seasonally, with high and low demand periods critical for capacity planning. Identifying these periods allows for better maintenance forecasting at the lowest cost. The ideal period to perform wind turbine fault maintenance is during low production periods to avoid high costs. This feature identifies the 6 months out of the year with the highest and lowest production amounts, respectively. 
 
 ***
 
@@ -30,6 +30,7 @@ Energy production varies seasonally, with high and low demand periods critical f
 ### Implementation
 * Extract monthly production totals from SCADA date.
 * Sort production data to identify top and bottom production months.
+* Visualize monthly production to identify consecutive months of high and low production to determine 6 month season.
 * Use results for seasonal tagging for optimal maintenance strategy. 
 
 ***
@@ -38,6 +39,7 @@ Energy production varies seasonally, with high and low demand periods critical f
 
 ***
 ### Revision History
+* Initial decision recorded on 2024-12-05
 
 ***
 ---
