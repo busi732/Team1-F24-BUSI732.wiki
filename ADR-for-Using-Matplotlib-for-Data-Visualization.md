@@ -46,9 +46,12 @@ To get started, ensure that Matplotlib is installed in the project's environment
 
 ```bash
 pip install matplotlib
+```
 
-2. Plotting Monthly Trends:
+### 2. Plotting Monthly Trends:
 To visualize monthly trends in wind speed and power output, use the following code:
+
+```python
 import matplotlib.pyplot as plt
 import pandas as pd
 
@@ -67,9 +70,10 @@ plt.ylabel('Value')
 plt.title('Monthly Trends in Wind Speed and Power Output')
 plt.legend()
 plt.show()
-
-3. Plotting Weekly Trends:
+```
+### 3. Plotting Weekly Trends:
 For weekly trend analysis of wind speed and power output, use the following:
+```python
 weekly_trends = merged_df.groupby('DayOfWeek').agg({
     'WEC: ava. windspeed': 'mean',
     'WEC: ava. Power': 'mean'
@@ -84,9 +88,11 @@ plt.ylabel('Value')
 plt.title('Weekly Trends in Wind Speed and Power Output')
 plt.legend()
 plt.show()
+```
 
-4. Correlation Matrix:
+### 4. Correlation Matrix:
 A correlation matrix helps identify relationships between different numerical variables. The following example visualizes the correlation matrix for SCADA data:
+```python
 import seaborn as sns
 
 # Generate a correlation matrix
@@ -97,7 +103,7 @@ plt.figure(figsize=(10, 8))
 sns.heatmap(scada_corr, annot=False, cmap="coolwarm", cbar=True)
 plt.title("Correlation Matrix for SCADA Data")
 plt.show()
-
+```
 ---
 ### References:
 Matplotlib Documentation: https://matplotlib.org/stable/contents.html
