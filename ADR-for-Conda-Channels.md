@@ -12,7 +12,8 @@ Conda channels are the locations where packages are stored. Packages (used for d
 ***
 
 ### Decision
-**Default Channel:** The **default channel** is the official repository maintained by Anaconda. It is stable, compatible, and suitable for production environments that require well-tested packages. Usually, the most used packages like Numpy, Scipy, and Pandas are installed using this channel. **We used this channel for most package installations.** 
+**Default Channel:** 
+The **default channel** is the official repository maintained by Anaconda. It is stable, compatible, and suitable for production environments that require well-tested packages. Usually, the most used packages like Numpy, Scipy, and Pandas are installed using this channel. **We used this channel for most package installations.** 
 
 __Advantages__
 * High reliability
@@ -23,7 +24,8 @@ __Disadvantages__
 * Slower updates: New packages are often delayed compared to other channels
 * Limited Selection of packages
 
-**Conda-Forge:** **Conda-Forge** is a community-maintained channel that offers a broad selection of packages and faster updates. It is the go-to channel for new tools that are not available in the default channel. **We used this channel for the PuLP package installation.** 
+**Conda-Forge:** 
+**Conda-Forge** is a community-maintained channel that offers a broad selection of packages and faster updates. It is the go-to channel for new tools that are not available in the default channel. **We used this channel for the PuLP package installation.** 
 
 __Advantages__
 * Large package library includes specialized packages
@@ -34,7 +36,8 @@ __Disadvantages__
 * Potential dependency conflicts
 * Slightly larger package sizes
 
-**Bioconda:** **Bioconda** is a specialized channel for bioinformatics software and tools. It is built on top of Conda-Forge.
+**Bioconda:** 
+**Bioconda** is a specialized channel for bioinformatics software and tools. It is built on top of Conda-Forge.
 
 __Advantages__
 * Tailored for bioinformatics
@@ -43,7 +46,8 @@ __Advantages__
 __Disadvantages__
 * Limited to bioinformatics
 
-**Intel Channel:** **Intel Channel** offers high-performance versions of popular packages, optimized for Intel hardware.
+**Intel Channel:** 
+**Intel Channel** offers high-performance versions of popular packages, optimized for Intel hardware.
 
 __Advantages__
 * Packages like numpy and scipy are optimized with Intel's Math Kernel Library
