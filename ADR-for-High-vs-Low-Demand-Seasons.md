@@ -34,6 +34,8 @@ Energy production varies seasonally, with high and low demand periods critical f
 * Use results for seasonal tagging for optimal maintenance strategy. 
 ![image](https://github.com/user-attachments/assets/e4b2051e-4927-4cae-8c99-3503f8b39123)
 
+High demand months (Oct-Mar): [3, 2, 1, 12, 11, 10] **October-March**
+Low demand months (Apr-Sep): [9, 8, 4, 7, 6, 5] **April-September**
 
 ***
 ### References
