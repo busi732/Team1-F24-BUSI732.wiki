@@ -1,4 +1,4 @@
-**Goal**: Logic for determining high and low demand months based on energy production data.
+**Goal**: Logic for determining high and low demand months based on energy production data to determine the optimal period to perform fault maintenance.
 
 **Date**: 2024-12-05
 
