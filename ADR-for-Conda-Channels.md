@@ -72,10 +72,12 @@ __Disadvantages__
 ***
 ### Implementation
 * Use the default channel by default
-conda install numpy pandas scipy
+
+"conda install numpy pandas scipy"
 
 * Use Conda-Forge for specialized packages
-conda install -c conda-forge pulp
+
+"conda install -c conda-forge pulp"
 
 ***
 ### References
