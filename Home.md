@@ -9,7 +9,7 @@ We hope to:
 
 **Wiki Contents:**
 - [ADR Template](wiki/ADR-Template)
-- [ADRs](wiki/ADRs)
+- [ADR for EDA](wiki/ADR-for-EDA)
 - [Questions for EnergyCo](wiki/Questions-for-EnergyCo)
 - [ADR on Conda](wiki/ADR-on-Conda)
 - [ADR on PuLP](wiki/ADR-on-PuLP)
