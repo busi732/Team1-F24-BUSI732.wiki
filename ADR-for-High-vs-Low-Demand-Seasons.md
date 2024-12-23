@@ -1,6 +1,7 @@
 **Goal**: Logic for determining high and low demand months based on energy production data.
 
 **Date**: 2024-12-05
+
 **Status**: Accepted
 
 ***
@@ -11,7 +12,8 @@ Energy production varies seasonally, with high and low demand periods critical f
 ***
 
 ### Decision
-We used monthly energy production data to identify the six months with the highest production as the __high-demand__ season, and the six months with the lowest production as the __low-demand__ season.
+* **High-Demand Season:** Identifies the six months with the highest production rates as the high-demand season. Fault maintenance during this period should be avoided, as it is more expensive. 
+* **Low-Demand Season:** Identifies the six months with the lowest production rates as the low-demand season. This period is optimal for fault maintenance. 
 
 ***
 
