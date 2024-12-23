@@ -94,6 +94,7 @@ The `environment.yml` file includes all required packages. Key packages for this
 ***
 ### Revision History
 2024-11-18: Initial ADR created and accepted.
+
 2024-12-10: Revised to address why Conda was chosen and alternatives considered.
 
 ***
