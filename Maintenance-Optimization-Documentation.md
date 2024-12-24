@@ -1,4 +1,5 @@
-## ADR: Optimization of Maintenance Strategy Based on Fault Severity
+# Maintenance Optimization Documentation
+_This page is part of the functional documentation for the project._
 
 **Goal:** Use fault severity to decide between in-house and external maintenance to optimize maintenance costs and minimize downtime.  
 
