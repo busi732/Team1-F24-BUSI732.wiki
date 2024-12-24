@@ -18,7 +18,7 @@ We hope to:
 - [ADR Template](wiki/ADR-Template)
 - [ADR for Output ERD tool](wiki/Project-ADR-for-ERD-tool)
 - [ADR for Integration](wiki/Project-ADR-for-Integration)
-- [ADR for Maintenance Optimization Strategy](ADR-for-Maintenance-Optimization-Strategy)
+- [Maintenance Optimization Documentation](Maintenance-Optimization-Documentation)
 - [ADR for Utilizing .gitignore for Project Collaboration](ADR-for-Utilizing-.gitignore-for-Project-Collaboration)
 - [ADR for Conda Channels](wiki/ADR-for-Conda-Channels)
 - [ADR for EDA](wiki/ADR-for-EDA)
